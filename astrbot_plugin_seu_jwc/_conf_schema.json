@@ -1,0 +1,7 @@
+{
+  "lecture_day": {
+    "description": "筛选文化素质讲座通知日期（近x天）",
+    "type": "int",
+    "default":5
+  }
+}
